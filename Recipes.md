@@ -11,5 +11,6 @@
   "Each": 1
 }
 ```
+- each Indian state is a box, size is the # of legislative constituencies in a state, color is based on the party in the central government matches that of the party in the state government.
 
 [[https://github.com/bkamapantula/joyful-data-recipes/blob/master/images/jd-states.jpg|states]]
