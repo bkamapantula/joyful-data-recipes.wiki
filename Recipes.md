@@ -1,0 +1,5 @@
+
+data: https://gist.githubusercontent.com/bkamapantula/0c5dfdfdbee43ea3f2c3a3a29ad5e6a8/raw/407c77118f3d8f468fd671d7bf3de95d61c05aa6/india-legislative-assembly-seats.json
+
+![states](images/)
+
